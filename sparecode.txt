@@ -1,0 +1,45 @@
+﻿                        <asp:TemplateField ControlStyle-Width="30">
+                            <HeaderTemplate>ID: </HeaderTemplate>
+                            <ItemTemplate>
+                                <asp:Label ID="gvID" runat="server" Text=' <%# Eval("id") %>' CssClass="label"></asp:Label>
+                            </ItemTemplate>
+                        </asp:TemplateField>
+                        <asp:TemplateField ControlStyle-Width="150">
+                            <HeaderTemplate>Full Name: </HeaderTemplate>
+                            <ItemTemplate>
+                                <asp:Label ID="gvFullName" runat="server" Text=' <%# Eval("fullName") %>' CssClass="label"></asp:Label>
+                            </ItemTemplate>
+                        </asp:TemplateField>
+                        <asp:TemplateField>
+                            <HeaderTemplate>Email Address: </HeaderTemplate>
+                            <ItemTemplate>
+                                <asp:Label ID="gvEmailAddress" runat="server" Text='<%# Eval("emailAddress") %>' CssClass="label"></asp:Label>
+                            </ItemTemplate>
+                        </asp:TemplateField>
+                        <asp:TemplateField ControlStyle-Width="400">
+                            <HeaderTemplate>Product Name: </HeaderTemplate>
+                            <ItemTemplate>
+                                <asp:Label ID="gvProductName" runat="server" Text='<%# Eval("productName") %>' CssClass="label"></asp:Label>
+                            </ItemTemplate>
+                        </asp:TemplateField>
+                        <asp:TemplateField ControlStyle-Width="100">
+                            <HeaderTemplate>Unit Price: </HeaderTemplate>
+                            <ItemTemplate>
+                                <asp:Label ID="gvUnitPrice" runat="server" Text='<%# Eval("unitPrice") %>' CssClass="label"></asp:Label>
+                            </ItemTemplate>
+                        </asp:TemplateField>
+                        <asp:TemplateField ControlStyle-Width="100">
+                            <HeaderTemplate>Quantity: </HeaderTemplate>
+                            <ItemTemplate>
+                                <asp:Label ID="gvQuantity" runat="server" Text='<%# Eval("quantity") %>' CssClass="label"></asp:Label>
+                            </ItemTemplate>
+                        </asp:TemplateField>
+
+
+            <ajaxToolkit:LineChart ID="LineChart1" runat="server" CategoriesAxis="Jun-2017, Jun-2018, Jun-2019, Jun-2020, Jun-2021" ChartTitle="Total Earnings: 2017-2021" ChartType="Basic">
+                <Series>
+                    <ajaxToolkit:LineChartSeries LineColor="Blue" Name="Earnings" Data="125000, 230500, 150125, 340100, 335000"/>
+                </Series>
+
+
+            </ajaxToolkit:LineChart>

@@ -1,0 +1,617 @@
+﻿html {
+    font-family: "Open Sans", Verdana, sans-serif;
+    max-width: 100%;
+
+}
+
+.body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100%;
+    height: 100%;
+    width: 100%;
+    margin: 0px;
+    background: linear-gradient(to top left, #ebebeb 50%, #fff 50%) no-repeat;
+    background-size: cover;
+}
+
+
+main {
+    flex-grow: 1;
+}
+
+
+/*navigation styling*/
+
+navdiv {
+    display: flex;
+    flex-wrap: wrap;
+    height: 30%;
+    margin-left: 30px;
+    text-align: center;
+    position: sticky;
+    position: -webkit-sticky;
+    align-self: flex-start;
+    top: 0;
+    z-index: 500;
+    
+}
+
+nav {
+    background-color: rgba(143,188,143,0.8);
+    border-radius: 10px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    
+    box-shadow: 3px 5px lightgrey;
+}
+nav > a {
+    margin: 15px;
+    display: inline-block;
+    font-size: 120%;
+    border-radius: 20px;
+    height: 40%;
+    padding: 5px;
+}
+
+    nav > a:hover {
+        background-color: rgba(219,224,228,0.7);
+    }
+
+.currentpage{
+    color: darkgreen;
+}
+.currentpage:hover {
+    background-color: transparent;
+}
+
+
+
+
+/*label and textbox styling*/
+
+.label {
+    width: 180px;
+    display: inline-block;
+}
+
+#txtUnitPrice, #txtUnitPrice1, #txtUnitPrice2, #txtUnitPrice3 {
+    width: 100px;
+} 
+
+.shrinklabel {
+    display: inline-block;
+}
+
+
+.rfv {
+    color: red;
+}
+
+#txtReorderLevel{
+    width: 30px;
+    display: inline-block;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+div {
+    margin-bottom: 10px;
+}
+.lblhidden{
+    display: none;
+}
+#largeOrders{
+    margin-left: 48%;
+    
+}
+
+
+
+
+/*button styling*/
+
+#btnSubmit, #btnCalculate, #btnInvSubmit, #btnAddSubmit, #btnPrevReorderNo, #btnNextReorderNo {
+    background-color: darkseagreen;
+    color: azure;
+    height: 25px;
+    width: auto;
+    box-shadow: 2px 2px lightgrey;
+}
+#btnInvSubmit {
+    margin-left: 600px;
+}
+#btnCalculate{
+    margin-left: 960px;
+}
+#btnAddSubmit{
+    margin-top: 25px;
+}
+
+#btnInvSubmit {
+    margin-right: 300px;
+}
+
+#btnPrevReorderNo, #btnNextReorderNo {
+    text-align: center;
+}
+
+
+    #btnSubmit:hover, #btnCalculate:hover, #btnInvSubmit:hover, #btnAddSubmit:hover, #btnNextReorderNo:hover, #btnPrevReorderNo:hover {
+        background-color: rgba(219,224,228,0.7);
+        color: black;
+    }
+
+
+
+/*gridview styling*/
+
+#GridViewOrders {
+    margin: 0 auto;
+    border-color: transparent;
+
+}
+    #GridViewOrders tr:nth-child(2n+2) {
+        background-color: rgba(0,0,0,0.1);
+    }
+
+
+
+
+/*table styling on invoice, print and stocktake*/
+
+table {
+    margin-top: 30px;
+    margin-bottom: 40px;
+    border-collapse: collapse;
+
+}
+
+#tblPrint {
+    max-width: 80%;
+}
+address{
+    margin-bottom: 30px;
+}
+
+tr, thead, td {
+    padding: 10px;
+}
+
+thead{
+   height: 70px;
+   border-bottom: 2px solid black;
+}
+
+#tblInvoice tr:hover, #tblStocktake tr:hover{
+    background-color: lightgrey;
+}
+#tblInvoice tbody {
+    border-bottom: 2px solid black;
+}
+#tblInvoice td{
+    height: 20px;
+}
+
+#tblStocktake tfoot {
+    border-top: 2px solid black;
+}
+
+
+tr{
+    padding: 10px;
+}
+
+th{
+    text-align: left;
+}
+
+#tblPrint thead, #tblPrint tbody{
+    margin-bottom: 20px;
+    border-color: black;
+    border-bottom: solid;
+    border-width: 2px;
+}
+
+#tblStocktake, #tblInvoice {
+    margin: 20px;
+}
+
+#tblPrint{
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+
+
+
+#frmAddCustomer{
+    margin-top: 60px;
+    margin-left: 20px;
+}
+
+
+
+
+/*text box alignment*/
+
+.txtInvItem{
+    width: 200px;
+}
+
+.txtQty, #txtQuantity {
+    text-align: right;
+    width: 40px;
+}
+
+.txtQty {
+    float: left;
+}
+
+.txtPrice, #txtUnitPrice, #txtUnitPrice1, #txtUnitPrice2, #txtUnitPrice3{
+    text-align: right;
+    width: 80px;
+    
+}
+.txtPrice{
+    float: left;
+}
+
+
+.total{
+    float:right;
+    text-align: right;
+}
+
+
+
+
+/*invoice styling*/
+
+#divprint{
+    min-width: 80%;
+    margin: 10px;
+    box-shadow: 2px 2px 2px grey;
+    padding-left: 15px;
+    padding-right: 15px;
+    padding-bottom: 100px;
+    border: 2px solid darkgrey;
+}
+
+
+
+/*header*/
+
+.header {
+    background-color: rgba(126,104,90,0.7);
+    color: white;
+    margin-bottom: 20px;
+    padding: 3px;
+    display: block;
+    text-align: center; 
+    width: 110%;
+    overflow: hidden;
+    margin-right: -10%;
+    margin-left: -10%;
+
+}
+
+
+
+/*footer styling*/
+
+.footer {
+    margin-top: 350px;
+    min-height: 100px;
+    max-height: 100px;
+    height: 100px;
+    position: relative;
+    left: -5px;
+    right: -5px;
+    display: block;
+    padding: 3px;
+    width: 100%;
+    background-color: #7e685a;
+    color: white;
+    text-align: left;
+}
+.copyright {
+    top: 60px;
+    right: 200px;
+    margin-left: 20px;
+}
+#backtohome{
+    margin-left: 10px;
+}
+
+
+
+/*image styling*/
+
+.logo, #logoprint, #indexgumdiv, #indexgum, #indexpawdiv, #indexpaw, #indexfloweringgum, #indexfloweringgumdiv, #addoak,
+#addoakdiv, #addwaratah, #invwandererdiv, #invwanderer {
+    position: relative;
+}
+
+#indexgum, #indexpaw, #indexfloweringgum, #addoak, #addprincessgum, #addwaratah, #invwanderer {
+    display: block;
+    height: auto;
+    box-shadow: 3px 3px 3px grey;
+
+}
+
+#indexfloweringgum {
+    left: 40%;
+    bottom: 60%;
+    width: 400px;
+    height: auto;
+}
+
+#indexfloweringgumdiv{
+    top: -160px;
+    left: 60%;
+}
+
+
+
+#addoakdiv {
+    float: right;
+    right: 5%;
+    margin-left: 20px;
+}
+
+#addoakdiv > img{
+    margin-bottom: 50px;
+}
+
+#indexgumdiv, #indexpawdiv, #indexfloweringgumdiv, #addoakdiv{
+    margin-top: 30px;
+    width: 350px;
+    height: auto;
+}
+
+#indexgumdiv {
+    margin-top: 50px;
+    left: 5%;
+    bottom: -100px;
+}
+
+#indexpawdiv {
+    left: 40%;
+}
+
+#invwanderer {
+    margin-top: 30px;
+    width: 450px;
+    height: auto;
+    float: right;
+    bottom: -300px;
+    right: 3%;
+}
+
+
+
+
+#indexgum, #indexpaw, #addoak, #addprincessgum, #addwaratah{
+    width: 350px;
+}
+
+
+.logo {
+    min-width: 20%;
+    max-width: 20%;
+    width: 20%;
+    height: auto;
+    right: 30%;
+    top: 28px;
+    padding-left: 4px;
+    margin-left: 12px;
+    margin-bottom: -15px;
+}
+
+#logoprint {
+    left: 68%;
+    bottom: 58px;
+    padding-left: 4px;
+    margin-right: 12px;
+    margin-bottom: -15px;
+    width: 30%;
+    min-width: 30%;
+    max-width: 35%;
+    height: auto;
+}
+
+#chartdiv > img{
+    margin-left: 20px;
+}
+
+
+/*media query for responsiveness*/
+
+@media screen and (min-width: 300px) and (max-width: 750px) {
+    
+    /*grid view*/
+
+    #GridViewOrders {
+        max-width: 80%;
+        font-size: 75%;
+        margin-bottom: 5px;
+        width: 90%;
+        height: 100%;
+        margin: 0 auto;
+        border-style: none;
+    }
+
+
+    #GridViewOrders thead {
+        float: left;
+    }
+
+    #ctTotalEarnings {
+        margin: 3px;
+        height: 800%;
+        width: 80%;
+        font-size: 50%;
+    }
+
+
+
+    /*tables*/
+
+    #tblPrint {
+        min-width: 90%;
+        font-size: 80%;
+        column-width: 20px;
+        padding: 10px;
+    }
+    #tblPrint td {
+        max-width: 20px;
+    }
+    .tditem{
+        min-width: 65px;
+    }
+
+    .total {
+        float: left;
+        text-align: left;
+    }
+
+
+
+    #tblInvoice, #tblInvoice thead, #tblInvoice tbody, #tblInvoice th, #tblInvoice td, #tblInvoice tr,
+    #tblStocktake, #tblStocktake thead, #tblStocktake tbody, #tblStocktake th, #tblStocktake td, #tblStocktake tr, #tblStocktake tfoot{
+        display: block;
+    }
+    
+    #tblStocktake tr {
+        min-width: 310%;
+    }
+
+ 
+
+    /*images*/
+
+    #indexgumdiv {
+
+        margin-top: 20px;
+        top: 90%;
+        left: 2%;
+        float: right;
+        width: 50%;
+
+    }
+
+    #indexpawdiv {
+        left: 2%;
+    }
+
+    #indexgum {
+        width: 200px;
+
+    }
+
+    #indexpaw, #addoak, #addprincessgum, #addwaratah {
+        width: 240px;
+    }
+
+    #indexfloweringgumdiv{
+        left: 25%;
+        top: 150%;
+        float: right;   
+    }
+
+    #indexfloweringgum { 
+        width: 220px;
+    }
+
+    
+    #addoakdiv{
+        bottom: -30%;
+        
+    }
+
+
+
+    #invwanderer{
+        position: absolute;
+        bottom: -900px;
+        right: 20%;
+        width: 350px;
+
+    }
+
+
+
+
+    /*buttons*/
+
+    #btnCalculate {
+        margin-left: 20px;
+    }
+
+    #btnInvSubmit {
+        margin-left: 20px;
+    }
+    
+    .logo{
+        top: 10px;
+    }
+
+
+    /*labels*/
+
+    .lblhidden {
+        display: inline-block;
+    }
+    .txtQty {
+        float: none;
+    }
+
+    .shrinklabel {
+        width: 10%;
+    }
+
+    #largeOrders {
+        font-size: 80%;
+    }
+
+    .itemlabel {
+        width: 10%;
+     }
+
+    .trlabel {
+        height: 2px;
+    }
+
+    #tblInvoice tbody .label, #tblStocktake thead .trlabel {
+        display: none;
+    }
+
+    #tblStocktake{
+        width: 30%;
+        margin-left: 10px;
+    }
+
+    #txtReorder, #txtReorder2, #txtReorder3, #txtSubtotal, #txtSubtotal2, #txtSubtotal3 {
+        display: block;
+    }
+
+
+
+    /*text boxes*/
+
+    #tblInvoice tbody .txtInvItem, #tblInvoice tbody .txtUnitPrice, .txtQty, .ddlStock, #tbStocktake tbody .txtQty {
+        display: block;
+        float: right;
+    }
+    .txtPrice {
+        float: right;
+    }
+
+}
+
+/*media query for home link at bottom of invoice to not display upon printing*/
+@media print {
+    #backtohome {
+        display: none;
+    }
+    
+}

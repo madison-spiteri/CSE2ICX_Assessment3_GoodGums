@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PurchaseCollection xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <purchases>
+    <Purchase>
+      <id>1</id>
+      <fullName>John</fullName>
+      <emailAddress>john@gmail.com</emailAddress>
+      <productName>Red Flowering Gum | Corymbia ficifolia</productName>
+      <unitPrice>25</unitPrice>
+      <quantity>8</quantity>
+    </Purchase>
+  </purchases>
+</PurchaseCollection>

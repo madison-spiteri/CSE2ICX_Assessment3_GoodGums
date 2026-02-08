@@ -1,0 +1,45 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.cache
+*.ilk
+*.log
+*.obj
+*.pch
+*.pdb
+*.ipch
+*.iobj
+*.idb
+*.exp
+bin/
+obj/
+Debug/
+Release/
+x64/
+x86/
+build/
+TestResults/
+_ReSharper*/
+*.DotSettings.user
+*.ncb
+*.opensdf
+*.sdf
+*.VC.db
+
+# ASP.NET
+App_Data/
+*.publishsettings
+
+# C++
+*.exe
+*.dll
+*.lib
+*.app
+*.o
+*.a
+*.out
+
+# NuGet
+*.nupkg
+packages/
